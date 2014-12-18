@@ -18,5 +18,3 @@ Scenarios:
 Pär Svensson är singel och har bjudit ut en tjej på dejt till restaurangen Tranan, han vill veta vad för olika rätter de har och priserna och han vill kunna boka ett bord. 
 
 Faker och hans lag vill fira att de har vunnit World Championship i League Of Legends. Fakers lag är på besök i Sverige för att fira vinsten, de bestämmer sig för att gå till restaurangen Tranan, de vill kolla vart det ligger och vad för rätter de har att äta.
-
-
