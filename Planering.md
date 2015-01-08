@@ -20,3 +20,5 @@ Pär Svensson är singel och har bjudit ut en tjej på dejt till restaurangen Tr
 Faker och hans lag vill fira att de har vunnit World Championship i League Of Legends. Fakers lag är på besök i Sverige för att fira vinsten, de bestämmer sig för att gå till restaurangen Tranan, de vill kolla vart det ligger och vad för rätter de har att äta.
 
 Daniel WAllén: Jag kände att personas var slarvigt gjorda och bör gå in lite mer på djupet, men senariosna var väl gjorda och beskrev olika scenarios de kunde använda appen till.
+
+Olof och Elias: Vi känner att scenarios var välgjorda och man kunde känna sig in i deras situation och därmed förstå vad man kan använda applikationen till. Dock så kunde det ha blivit bättre om personas hade varit mer seriösa. 
